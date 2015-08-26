@@ -1,3 +1,3 @@
 yada yada
 
-Issue #34
+<a href="/nrdvana/test/issue/34>Issue #34</a>
